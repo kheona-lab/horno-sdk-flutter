@@ -3,7 +3,7 @@ description: >-
   Horno in a Flutter app: an anonymous id per device, events kept on the
   device while offline and sent when the app goes to the background, and
   screen views from the navigator. Built on horno_dart_client.
-version: 1.0.0
+version: 0.1.0
 publish_to: none
 
 environment:
