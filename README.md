@@ -66,3 +66,10 @@ await horno.shutdown(); // before the process ends: sends what waits
 
 Flutter is pinned in `.fvmrc`. In each package: `dart pub get` (or `flutter pub get`), `dart analyze --fatal-infos`
 (`flutter analyze`), `dart run coverage:test_with_coverage` (`flutter test`). Tests never reach a network.
+
+Live check against a running Horno (never in CI), in `packages/flutter/horno_dart_client`, with two keys of a test
+workspace that has a People table:
+
+```bash
+HORNO_URL=http://127.0.0.1:4310 HORNO_COLLECT_KEY=… HORNO_SERVER_KEY=… dart run tool/smoke.dart
+```

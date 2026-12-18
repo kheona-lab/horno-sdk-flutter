@@ -33,12 +33,13 @@ which changes in both repositories together. How to use it: [README.md](README.m
 - `horno_dart_client`: 22 tests, 98.6 % of lines; CI enforces `failUnder` 98. `horno_flutter`: 4 widget tests
   (preferences, background flush, navigator); its coverage is not gated (kheona: Flutter).
 - Tested locally with Flutter 3.50.0; CI runs the pinned 3.50.1.
-- **UNVERIFIED:** on a real phone or simulator; against a running Horno (the JS SDK's live check passed on 2026-12-18,
-  this one has none yet); on the web (`X-Client`, `shared_preferences` on the web).
+- Live check `horno_dart_client/tool/smoke.dart` (README, Developing): passed against the local Horno on 2026-12-18,
+  9 of 9 (device events then sign-in, the collect-only key refused on lists, lists, message, server event; one customer).
+- **UNVERIFIED:** `horno_flutter` on a real phone or simulator (device storage, sending on background); on the web
+  (`X-Client`, `shared_preferences` on the web).
 
 ## Open
 
-- A live check against a running Horno, like horno-sdk-js's `npm run smoke`.
 - The `/api/v1` description (OpenAPI) in Horno, which both SDKs would be tested against.
 - Widget tests hold the Flutter clock: a test that awaits `shutdown()` inside `tester.runAsync` after events were
   stored in the fake clock hangs (its store writes run in the fake zone). Tests call `flush()` there.
