@@ -134,7 +134,7 @@ packages:
       path: "../horno_dart_client"
       relative: true
     source: path
-    version: "1.0.0"
+    version: "0.1.0"
   http:
     dependency: "direct main"
     description:
