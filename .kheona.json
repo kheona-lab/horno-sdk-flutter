@@ -1,0 +1,14 @@
+{
+  "role": "library",
+  "workflows": {
+    "ci": {
+      "packages": [
+        {
+          "path": "packages/flutter/horno_dart_client",
+          "failUnder": 98
+        },
+        "packages/flutter/horno_flutter"
+      ]
+    }
+  }
+}

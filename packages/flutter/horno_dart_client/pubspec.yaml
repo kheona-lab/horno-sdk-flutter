@@ -1,0 +1,17 @@
+name: horno_dart_client
+description: >-
+  Horno's client in pure Dart: events, identities, lists, messages and form
+  links, with an offline queue, consent and retries. Runs in apps and servers.
+version: 0.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  http: ^1.6.0
+
+dev_dependencies:
+  coverage: ^1.15.0
+  lints: ^6.0.0
+  test: ^1.26.0

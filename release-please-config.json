@@ -1,0 +1,21 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "release-type": "dart",
+  "include-component-in-tag": true,
+  "include-v-in-tag": true,
+  "tag-separator": "-",
+  "bump-minor-pre-major": true,
+  "packages": {
+    "packages/flutter/horno_dart_client": {
+      "package-name": "horno_dart_client",
+      "component": "horno_dart_client",
+      "changelog-path": "CHANGELOG.md",
+      "extra-files": ["lib/src/version.dart"]
+    },
+    "packages/flutter/horno_flutter": {
+      "package-name": "horno_flutter",
+      "component": "horno_flutter",
+      "changelog-path": "CHANGELOG.md"
+    }
+  }
+}
