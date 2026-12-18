@@ -27,8 +27,9 @@ which changes in both repositories together. How to use it: [README.md](README.m
 
 ## State (2026-12-18)
 
-- First version, not released. Release-please: one component per package, `bump-minor-pre-major`, so the first
-  release is 0.1.0.
+- First release 0.1.0 (Guillaume's choice for horno-sdk-js, applied here), forced with `Release-As: 0.1.0`:
+  `bump-minor-pre-major` does not apply to a first release, which went out as 1.0.0 and was taken back the same day
+  (2026-12-18, nothing used it). Until 1.0, a feature moves the minor number.
 - `horno_dart_client`: 22 tests, 98.6 % of lines; CI enforces `failUnder` 98. `horno_flutter`: 4 widget tests
   (preferences, background flush, navigator); its coverage is not gated (kheona: Flutter).
 - Tested locally with Flutter 3.50.0; CI runs the pinned 3.50.1.
