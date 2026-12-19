@@ -7,8 +7,8 @@ which changes in both repositories together. How to use it: [README.md](README.m
 
 ## Decisions
 
-- **One repository per platform** (Guillaume, 2026-12-18): `<product>-sdk-<platform>`, like `uma-sdk-flutter`. Dart and
-  Flutter packages share this one, as uma-sdk-flutter does.
+- **One repository per platform** (decided 2026-12-18): `<product>-sdk-<platform>`. Dart and
+  Flutter packages share this one.
 - **MIT** (proposed, as horno-sdk-js): it is built into customers' apps.
 - Not on pub.dev: consumers use a git dependency at a tag (`horno_flutter-vX.Y.Z`).
 - Pure Dart package: only `http`. Flutter package: adds `shared_preferences` (`SharedPreferencesAsync`) and `AppLifecycleListener`.
@@ -27,7 +27,7 @@ which changes in both repositories together. How to use it: [README.md](README.m
 
 ## State (2026-12-18)
 
-- First release 0.1.0 (Guillaume's choice for horno-sdk-js, applied here), forced with `Release-As: 0.1.0`:
+- First release 0.1.0 (chosen for horno-sdk-js, applied here), forced with `Release-As: 0.1.0`:
   `bump-minor-pre-major` does not apply to a first release, which went out as 1.0.0 and was taken back the same day
   (2026-12-18, nothing used it). Until 1.0, a feature moves the minor number.
 - `horno_dart_client`: 22 tests, 98.6 % of lines; CI enforces `failUnder` 98. `horno_flutter`: 4 widget tests
