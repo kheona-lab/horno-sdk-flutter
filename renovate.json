@@ -1,6 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>kheona-lab/kheona-skill//renovate/default#v2.22.3"],
+  "extends": ["github>kheona-lab/kheona-skill//renovate/default#v2.26.3"],
   "constraints": {
     "flutter": "3.50.1"
   }
